@@ -1,0 +1,12 @@
+streamlit
+pdfplumber
+pandas
+pillow
+pytesseract
+
+langchain
+chromadb
+google-generativeai
+pypdf
+langchain-community
+langchain_google_genai
